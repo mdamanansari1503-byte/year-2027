@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff4f7" />
+  <title>For Appi • 2027</title>
+
+  <!-- Refined Luxury + Bilingual Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@600;700&family=Kalam:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Phone-Framed Floral Petals & Fireworks Layer (Never leaks outside phone layout!) -->
+  <div class="phone-fx-layer" id="phone-fx-layer" aria-hidden="true">
+    <canvas id="petals-canvas"></canvas>
+    <canvas id="fx-canvas"></canvas>
+  </div>
+
+  <!-- ================= CINEMATIC OPENING GATE ================= -->
+  <div class="intro-gate" id="intro-gate" role="dialog" aria-label="Open for Appi">
+    <div class="intro-flora flora-tl" aria-hidden="true"></div>
+    <div class="intro-flora flora-br" aria-hidden="true"></div>
+
+    <div class="intro-card">
+      <div class="intro-seal-ring">
+        <div class="intro-rose">🌹</div>
+      </div>
+      <p class="intro-kicker">2027</p>
+      <h1 class="intro-heading">For My<br /><span>Appi</span></h1>
+      <p class="intro-sub">मेरी प्यारी अप्पी</p>
+
+      <button class="btn-luxe btn-open-surprise" id="btn-open-surprise">
+        <span class="btn-shine"></span>
+        <span>Open</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= MAIN MOBILE-FIRST SHELL ================= -->
+  <main class="app-shell">
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="hero" class="hero-section">
+      <!-- Ambient Breathing Rose & Gold Aura -->
+      <div class="hero-aura" aria-hidden="true"></div>
+
+      <!-- Hanging Delicate Gold Stars & Pearls -->
+      <div class="hero-garland" aria-hidden="true">
+        <span class="garland-drop g1"><i></i><b>✦</b></span>
+        <span class="garland-drop g2"><i></i><b>✧</b></span>
+        <span class="garland-drop g3"><i></i><b>✦</b></span>
+        <span class="garland-drop g4"><i></i><b>✧</b></span>
+      </div>
+
+      <!-- Royal Arched Luxury Invitation Card -->
+      <div class="hero-arch-wrap reveal">
+        <!-- Lush Botanical Rose & Eucalyptus Crown SVG -->
+        <svg class="floral-crown" viewBox="0 0 420 140" aria-hidden="true">
+          <g fill="none" stroke="#6f9576" stroke-width="2.2" stroke-linecap="round">
+            <path d="M28,118 Q62,38 210,32 Q358,38 392,118" opacity="0.72" />
+            <path d="M72,72 Q96,38 134,42" opacity="0.55" />
+            <path d="M348,72 Q324,38 286,42" opacity="0.55" />
+          </g>
+          <!-- Soft Eucalyptus Leaves -->
+          <g fill="#8ab090" opacity="0.82">
+            <ellipse cx="58" cy="86" rx="15" ry="7" transform="rotate(-48 58 86)" />
+            <ellipse cx="96" cy="56" rx="16" ry="6.5" transform="rotate(-26 96 56)" />
+            <ellipse cx="146" cy="39" rx="14" ry="5.5" transform="rotate(-12 146 39)" />
+            <ellipse cx="362" cy="86" rx="15" ry="7" transform="rotate(48 362 86)" />
+            <ellipse cx="324" cy="56" rx="16" ry="6.5" transform="rotate(26 324 56)" />
+            <ellipse cx="274" cy="39" rx="14" ry="5.5" transform="rotate(12 274 39)" />
+          </g>
+          <g fill="#b5cfa8" opacity="0.75">
+            <ellipse cx="78" cy="68" rx="12" ry="5" transform="rotate(-38 78 68)" />
+            <ellipse cx="122" cy="48" rx="11" ry="4.5" transform="rotate(-16 122 48)" />
+            <ellipse cx="342" cy="68" rx="12" ry="5" transform="rotate(38 342 68)" />
+            <ellipse cx="298" cy="48" rx="11" ry="4.5" transform="rotate(16 298 48)" />
+          </g>
+          <!-- Center Blooming Garden Rose Cluster -->
+          <g transform="translate(210,34)">
+            <circle cx="-26" cy="8" r="14" fill="#fbd2de" />
+            <circle cx="-26" cy="8" r="8" fill="#ea8da8" />
+            <circle cx="-26" cy="8" r="3" fill="#f7dca0" />
+            <circle cx="26" cy="8" r="14" fill="#fbd2de" />
+            <circle cx="26" cy="8" r="8" fill="#ea8da8" />
+            <circle cx="26" cy="8" r="3" fill="#f7dca0" />
+            <circle r="22" fill="#f7b2c6" />
+            <circle r="16" fill="#e56f92" />
+            <circle r="10" fill="#c73f6a" />
+            <circle r="4.5" fill="#9c244b" />
+            <path d="M-9,-4 Q0,-12 9,-4 Q6,6 0,8 Q-6,6 -9,-4Z" fill="#f28aa9" opacity="0.55" />
+            <circle cx="0" cy="0" r="2.2" fill="#fce4a6" />
+          </g>
+          <!-- Side Blush Blossoms -->
+          <g transform="translate(132,45)">
+            <circle r="11" fill="#fde0e8" />
+            <circle r="6" fill="#e57898" />
+            <circle r="2.4" fill="#f6d58c" />
+          </g>
+          <g transform="translate(288,45)">
+            <circle r="11" fill="#fde0e8" />
+            <circle r="6" fill="#e57898" />
+            <circle r="2.4" fill="#f6d58c" />
+          </g>
+          <!-- Golden Foil Berries & Sparkles -->
+          <g fill="#d7a64a">
+            <circle cx="44" cy="108" r="4.2" />
+            <circle cx="88" cy="74" r="3.6" />
+            <circle cx="164" cy="48" r="3.4" />
+            <circle cx="256" cy="48" r="3.4" />
+            <circle cx="332" cy="74" r="3.6" />
+            <circle cx="376" cy="108" r="4.2" />
+          </g>
+        </svg>
+
+        <div class="hero-card">
+          <div class="hero-inner-foil" aria-hidden="true"></div>
+
+          <!-- Top Date Crest -->
+          <div class="hero-crest">
+            <span class="crest-line"></span>
+            <span class="crest-text">✦ 01 • 01 • 2027 ✦</span>
+            <span class="crest-line"></span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="ht-script">Happy New Year</span>
+            <span class="ht-year-wrap">
+              <span class="ht-year">2027</span>
+            </span>
+            <span class="ht-sub">Meri Pyaari <span class="name-glow">Appi</span></span>
+          </h1>
+
+          <!-- Ornate Gold Swash Underline -->
+          <svg class="gold-swash" viewBox="0 0 180 18" aria-hidden="true">
+            <path d="M8,9 Q45,2 90,9 T172,9" fill="none" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="90" cy="9" r="3" fill="#c9973e"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#c9973e" stop-opacity="0"/>
+                <stop offset="50%" stop-color="#c9973e"/>
+                <stop offset="100%" stop-color="#c9973e" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <p class="hero-copy">
+            नया साल, नई खुशियाँ और हमेशा आपका साथ।
+          </p>
+
+          <!-- Jewel-Box Countdown -->
+          <div class="countdown-card" id="countdown-wrap">
+            <div class="cd-grid" id="countdown-grid">
+              <div class="cd-cell"><span id="cd-days">00</span><small>Days</small></div>
+              <div class="cd-sep">•</div>
+              <div class="cd-cell"><span id="cd-hours">00</span><small>Hours</small></div>
+              <div class="cd-sep">•</div>
+              <div class="cd-cell"><span id="cd-mins">00</span><small>Mins</small></div>
+              <div class="cd-sep">•</div>
+              <div class="cd-cell"><span id="cd-secs">00</span><small>Secs</small></div>
+            </div>
+            <div class="cd-celebrate hidden" id="celebrate-banner">
+              ✨ नया साल मुबारक हो, Appi! ✨
+            </div>
+          </div>
+
+          <button id="btn-fireworks" class="btn-luxe btn-celebrate-hero btn-locked" disabled>
+            <span class="btn-shine"></span>
+            <span>Celebrate</span> <span>🎆</span>
+          </button>
+
+          <!-- Delicate Bottom Floral Corner Sprigs -->
+          <div class="hero-bottom-sprig" aria-hidden="true">❧ &nbsp; ❀ &nbsp; ❧</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCKED SURPRISE VAULT (Blurred & Locked until Timer Ends + Celebrate Clicked!) -->
+    <div class="vault-shell" id="vault-shell">
+      <div class="vault-lock-overlay" id="vault-lock-overlay" aria-hidden="true">
+        <div class="vault-lock-pill">
+          <span class="vl-icon">🔒</span>
+          <span class="vl-text" id="vl-text">Unlocks on 1 Jan 2027</span>
+        </div>
+      </div>
+
+      <div class="vault-content" id="vault-content">
+    <!-- Floral Divider -->
+    <div class="floral-divider reveal" aria-hidden="true">
+      <span class="div-line"></span>
+      <span class="div-icon">❀</span>
+      <span class="div-line"></span>
+    </div>
+
+    <!-- ================= SPOTIFY-STYLE NOW PLAYING CARD ================= -->
+    <section id="music-card-section" class="section-block reveal">
+      <div class="spotify-card" id="spotify-card">
+        <div class="sp-art-wrap">
+          <img src="images/cover-collage.jpg" alt="For Appi" class="sp-art" draggable="false" />
+        </div>
+
+        <div class="sp-meta-row">
+          <div class="sp-meta-text">
+            <h3 class="sp-title" id="sp-title">For My Pyaari Appi</h3>
+            <p class="sp-artist" id="sp-artist">Special 2027 Mix • Hindi</p>
+          </div>
+          <button class="sp-like-btn liked" id="sp-like-btn" aria-label="Favorite">♥</button>
+        </div>
+
+        <!-- Progress Scrubber Bar -->
+        <div class="sp-progress-wrap">
+          <input type="range" class="sp-seek" id="sp-seek" min="0" max="100" value="0" step="0.1" aria-label="Seek music" />
+          <div class="sp-times">
+            <span id="sp-cur">0:00</span>
+            <span id="sp-dur">2:57</span>
+          </div>
+        </div>
+
+        <!-- Playback Controls -->
+        <div class="sp-controls">
+          <button class="sp-ctl-btn" id="sp-rew" aria-label="Back 10 seconds">↺</button>
+          <button class="sp-play-btn" id="sp-play-btn" aria-label="Play or pause">▶</button>
+          <button class="sp-ctl-btn" id="sp-fwd" aria-label="Forward 10 seconds">↻</button>
+        </div>
+
+        <!-- Synced Lyrics Card (Spotify-style!) -->
+        <div class="sp-lyrics-box">
+          <div class="sp-lyrics-head">
+            <span>Lyrics</span>
+            <span class="sp-live-eq" id="sp-live-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="sp-lyrics-scroll" id="sp-lyrics-scroll">
+            <!-- Populated by js/app.js from js/lyrics.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floral Divider -->
+    <div class="floral-divider reveal" aria-hidden="true">
+      <span class="div-line"></span>
+      <span class="div-icon">❁</span>
+      <span class="div-line"></span>
+    </div>
+
+    <!-- ================= DIARIES / BOOKS SECTION ================= -->
+    <section id="bookshelf" class="section-block">
+      <div class="section-head reveal">
+        <h2 class="sec-title">Little Books For You</h2>
+        <p class="sec-sub">छोटी-छोटी किताबें, सिर्फ आपके लिए</p>
+      </div>
+
+      <div class="books-grid">
+        <button class="luxe-book book-rose reveal" data-book="magic" aria-label="Open Jadu Ki Kitab">
+          <div class="luxe-cover">
+            <div class="cover-foil-frame">
+              <div class="cover-ribbon-mark"></div>
+              <div class="cover-icon">🧸</div>
+              <h3 class="cover-name">Jadu Ki<br />Kitab</h3>
+              <div class="cover-flourish">❦</div>
+            </div>
+          </div>
+        </button>
+
+        <button class="luxe-book book-plum reveal" data-book="atoz" aria-label="Open A to Z Diary">
+          <div class="luxe-cover">
+            <div class="cover-foil-frame">
+              <div class="cover-rings" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="cover-icon">💌</div>
+              <h3 class="cover-name">A to Z<br />Diary</h3>
+              <div class="cover-flourish">❦</div>
+            </div>
+          </div>
+        </button>
+
+        <button class="luxe-book book-sage reveal" data-book="memories" aria-label="Open Yaadein Diary">
+          <div class="luxe-cover">
+            <div class="cover-foil-frame">
+              <div class="cover-ribbon-mark mark-gold"></div>
+              <div class="cover-icon">🌸</div>
+              <h3 class="cover-name">Yaadein</h3>
+              <div class="cover-flourish">❦</div>
+            </div>
+          </div>
+        </button>
+
+        <button class="luxe-book book-cards reveal" data-book="cards" aria-label="Open Little Cards">
+          <div class="luxe-cover">
+            <div class="cover-foil-frame">
+              <div class="cover-ribbon-mark mark-cream"></div>
+              <div class="cover-icon">☀️</div>
+              <h3 class="cover-name">Little<br />Cards</h3>
+              <div class="cover-flourish">❦</div>
+            </div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <div class="floral-divider reveal" aria-hidden="true">
+      <span class="div-line"></span>
+      <span class="div-icon">❁</span>
+      <span class="div-line"></span>
+    </div>
+
+    <!-- ================= VINTAGE ROYAL SCROLL LETTER ================= -->
+    <section id="scroll-section" class="section-block">
+      <div class="section-head reveal">
+        <h2 class="sec-title">A Letter For Appi</h2>
+        <p class="sec-sub">मेरी प्यारी अप्पी के नाम</p>
+      </div>
+
+      <div class="scroll-stage reveal">
+        <div class="royal-scroll" id="royal-scroll">
+          <!-- Top Turned Wooden Rod -->
+          <div class="scroll-rod rod-top" aria-hidden="true">
+            <span class="rod-finial"></span>
+            <span class="rod-body"></span>
+            <span class="rod-finial"></span>
+          </div>
+
+          <!-- Ribbon Arms (part smoothly when seal breaks!) -->
+          <div class="silk-ribbon ribbon-left" aria-hidden="true"></div>
+          <div class="silk-ribbon ribbon-right" aria-hidden="true"></div>
+
+          <!-- Parchment Sheet (unfurls smoothly like real scroll!) -->
+          <div class="scroll-viewport" id="scroll-viewport">
+            <div class="scroll-parchment" id="scroll-parchment">
+              <div class="scroll-inner-frame">
+                <div class="scroll-top-flourish ink-line">❦ &nbsp; ✦ &nbsp; ❦</div>
+                <p class="scroll-date ink-line">1 January 2027</p>
+                <h3 class="scroll-heading ink-line">Meri Pyaari Appi,</h3>
+
+                <div class="scroll-prose">
+                  <p class="ink-line">
+                    Saal badalte rehte hain, par mere liye har naye saal ki sabse khoobsurat baat sirf ek hi hai — <strong>aapka mere saath hona.</strong>
+                  </p>
+                  <p class="ink-line">
+                    Chahe hum kitna bhi lad lein ya chidha lein, sach yahi hai ki <em>aap meri zindagi ka sabse pyaara aur safe ghar ho.</em>
+                  </p>
+                  <blockquote class="scroll-shayari ink-line">
+                    हर साल बदले, मौसम बदले…<br />
+                    पर दुआ है कि आपकी मुस्कान<br />
+                    और हमारा साथ हमेशा यूँ ही बना रहे। 🌸
+                  </blockquote>
+                  <p class="ink-line">
+                    Dua hai ki 2027 aapke liye dher saari khushiyan, sukoon aur wo har khwab le kar aaye jo aapke dil mein hai.
+                  </p>
+                  <p class="scroll-final ink-line">
+                    <strong>Happy New Year 2027, Appi ❤️</strong>
+                  </p>
+                </div>
+
+                <div class="scroll-footer ink-line">
+                  <span class="scroll-sign">Always Yours</span>
+                  <div class="royal-stamp">2027<br />✦</div>
+                </div>
+                <div class="scroll-top-flourish ink-line">❦ &nbsp; ✦ &nbsp; ❦</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Turned Wooden Rod (glides smoothly down as parchment opens!) -->
+          <div class="scroll-rod rod-bottom" aria-hidden="true">
+            <span class="rod-finial"></span>
+            <span class="rod-body"></span>
+            <span class="rod-finial"></span>
+          </div>
+
+          <!-- Crimson Wax Seal -->
+          <button class="wax-seal-btn" id="wax-seal-btn" aria-label="Open letter">
+            <span class="wax-ring-pulse"></span>
+            <span class="wax-circle">
+              <span class="wax-letter">A</span>
+              <span class="wax-heart">❤</span>
+            </span>
+          </button>
+        </div>
+
+        <button class="scroll-close-link hidden" id="btn-toggle-scroll">Close Letter</button>
+      </div>
+    </section>
+
+    <!-- ================= MINIMAL FOOTER ================= -->
+    <footer class="app-footer reveal">
+      <div class="footer-rose">🌹</div>
+      <p class="footer-hi">हमेशा मुस्कुराती रहना, Appi</p>
+      <p class="footer-year">2027</p>
+    </footer>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= TINY FLOATING VINYL BUTTON (NO NAVBAR!) ================= -->
+  <button class="floating-music-btn" id="floating-music-btn" aria-label="Music">
+    <span class="fm-disc" id="dock-vinyl">🎵</span>
+  </button>
+
+  <!-- ================= COMPACT MUSIC DRAWER ================= -->
+  <div class="music-sheet hidden" id="music-sheet" role="dialog" aria-label="Music">
+    <div class="ms-head">
+      <div class="vinyl-disc" id="vinyl-disc"><span>🌹</span></div>
+      <div class="ms-meta">
+        <div class="ms-title-row">
+          <strong id="music-title">Hindi Melody</strong>
+          <div class="eq-bars" id="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <small id="music-subtitle">Now Playing</small>
+      </div>
+      <button class="ms-close" id="ms-close" aria-label="Close">✕</button>
+    </div>
+
+    <div class="ms-controls">
+      <button class="btn-luxe btn-rose btn-sm" id="music-play-btn">⏸ Pause</button>
+      <label class="btn-luxe btn-gold-soft btn-sm" for="song-file-input">
+        <span>🎶 Change Song</span>
+      </label>
+      <input type="file" id="song-file-input" accept="audio/*" hidden />
+    </div>
+  </div>
+
+  <!-- ================= PHONE-PERFECT 2-PAGE 3D BOOK READER ================= -->
+  <div class="reader-overlay hidden" id="reader-overlay" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="reader-backdrop" id="reader-backdrop"></div>
+    <div class="reader-shell">
+      <div class="reader-topbar">
+        <div class="reader-heading">
+          <span id="reader-emoji">📖</span>
+          <h2 id="reader-title">Book</h2>
+        </div>
+        <button class="close-reader-btn" id="close-reader-btn" aria-label="Close">✕</button>
+      </div>
+
+      <div class="reader-stage" id="reader-stage">
+        <div class="open-book-frame" id="open-book-frame">
+          <div class="paper-stack stack-left" aria-hidden="true"></div>
+          <div class="paper-stack stack-right" aria-hidden="true"></div>
+          <div class="book-spine-line" aria-hidden="true"></div>
+          <div class="open-book-wrap" id="open-book-wrap">
+            <div class="book-3d-stage" id="book-3d-stage"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reader-bottom">
+        <div class="reader-nav-row">
+          <button class="nav-arrow arrow-prev" id="book-prev" aria-label="Previous">‹</button>
+          <span class="page-indicator" id="page-indicator"></span>
+          <button class="nav-arrow arrow-next" id="book-next" aria-label="Next">›</button>
+        </div>
+        <div class="quick-jump" id="quick-jump"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clean Tap-to-Zoom Photo Lightbox -->
+  <div class="photo-lightbox hidden" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Memory photo">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <img id="lightbox-img" src="" alt="Yaad" />
+  </div>
+
+  <!-- Subtle Audio Element -->
+  <audio id="custom-audio" src="music/song.mp3" preload="auto" loop></audio>
+
+  <script src="js/audio.js"></script>
+  <script src="js/lyrics.js"></script>
+  <script src="js/doodle-cards.js"></script>
+  <script src="js/hug-book-pages.js"></script>
+  <script src="js/books-data.js"></script>
+  <script src="js/book-engine.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
